@@ -1,0 +1,49 @@
+.nav-link{
+    color: white !important;
+    transition: 0.3s;
+}
+.nav-link:focus{
+    background-color: #1ABC9C;
+}
+.home img{
+    width: 17%;
+}
+.about .container{
+    padding-top: 200px;
+    padding-bottom: 200px;
+}
+.layer{
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    background-color: #1ABC9C;
+    transition: 0.5s;
+}
+.layer i{
+    font-size: 100px !important;
+}
+.layer:hover{
+   opacity: 1;
+}
+.line{
+    width: 100px;
+    height:4px;
+    border-radius: 3px;
+}
+.divider i{
+    font-size: 2rem;
+}
+.home , .about ,button{
+    background-color: #1ABC9C;
+}
+footer , .Navbar{
+    background-color: #2C3E50;
+}
+.copyFooter{
+    background-color: #1A252F;
+}
